@@ -1,2 +1,3 @@
-# plantilla-labs-prueba
-Plantilla de labs de prueba (F2-T-33)
+# lab-01
+
+Enunciado de prueba de la tarea lab-01.
